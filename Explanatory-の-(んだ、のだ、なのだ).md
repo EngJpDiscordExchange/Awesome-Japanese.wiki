@@ -1,0 +1,1 @@
+https://www.wasabi-jpn.com/japanese-grammar/explanatory-noda/
